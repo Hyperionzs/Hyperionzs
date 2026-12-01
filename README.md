@@ -17,8 +17,8 @@
 
 ---
 
-- 👨‍💻 As a Frontend & Mobile Developer, I'm constantly learning and exploring new technologies to improve my skills.
-- 💬 Ask me about my experience with Frontend Development, Mobile Application Development, and IoT Projects.
+- 👨‍💻 As a Fullstack Developer, I'm constantly learning and exploring new technologies to improve my skills.
+- 💬 Ask me about my experience with Web Development, Mobile Application Development, and IoT Projects.
 - 🌱 I'm diving deeper into _[Mobile Development](https://flutter.dev/)_ and _[Web Technologies](https://developer.mozilla.org/en-US/docs/web/)_
 
 ## 🛠 &nbsp;Tech Stack
